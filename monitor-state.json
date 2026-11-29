@@ -2852,9 +2852,10 @@
   "outbox": [
     {
       "id": "110b5e270328f851b1868294097d998367314f5950e13f324bad8104febf0573",
-      "status": "dispatching",
+      "status": "accepted",
       "summary": "浙采雷达项目更新",
-      "content": "浙采雷达 · 2026/11/30 00:33:59\n新发现公告：关于2027年-2029年临平区国省道两侧绿化养护服务项目的澄清更正公告[耀华建设管理有限公司]\n类别：绿化养护\n公告阶段：更正公告\n地区：杭州 临平区\n采购人：杭州市临平区交通运输局（杭州市临平区交通运输行政执法队）\n预算：26,844,179 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=JJsQlmjR6VzGECjke%2FRwuA%3D%3D\n\n"
+      "content": "浙采雷达 · 2026/11/30 00:33:59\n新发现公告：关于2027年-2029年临平区国省道两侧绿化养护服务项目的澄清更正公告[耀华建设管理有限公司]\n类别：绿化养护\n公告阶段：更正公告\n地区：杭州 临平区\n采购人：杭州市临平区交通运输局（杭州市临平区交通运输行政执法队）\n预算：26,844,179 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=JJsQlmjR6VzGECjke%2FRwuA%3D%3D\n\n",
+      "acceptedAt": "2026-11-29T16:34:03.244Z"
     }
   ],
   "previous": {
