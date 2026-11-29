@@ -4997,19 +4997,19 @@
     ]
   },
   "lastCheck": {
-    "at": "2026-11-29T00:06:21.242Z",
+    "at": "2026-11-29T07:40:39.547Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1785
+        "scanned": 1786
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1872
+        "scanned": 1873
       },
       {
         "source": "zj",
@@ -5033,7 +5033,7 @@
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2605
+        "scanned": 2606
       },
       {
         "source": "nb",
