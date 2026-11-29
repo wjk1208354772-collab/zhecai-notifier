@@ -2830,6 +2830,9 @@
     },
     "zj:LDaIp680YXyrA5f8tFKL2A==": {
       "fingerprint": "b214b1362dc271dcdd7b4faab1ab2c6e8f28be6d8e07d991de1f8c476363e483"
+    },
+    "zj:JJsQlmjR6VzGECjke/RwuA==": {
+      "fingerprint": "3219a679eb042a314c5678320c2f2e53e05909dca05f8138ad511922e26fe4cb"
     }
   },
   "reminders": {
@@ -2846,7 +2849,14 @@
     "nb:nb:60214976-9488-4919-ad14-afeed071e32b:deadline:1795154400000": true,
     "health:nb:2026-11-26": true
   },
-  "outbox": [],
+  "outbox": [
+    {
+      "id": "110b5e270328f851b1868294097d998367314f5950e13f324bad8104febf0573",
+      "status": "pending",
+      "summary": "浙采雷达项目更新",
+      "content": "浙采雷达 · 2026/11/30 00:33:59\n新发现公告：关于2027年-2029年临平区国省道两侧绿化养护服务项目的澄清更正公告[耀华建设管理有限公司]\n类别：绿化养护\n公告阶段：更正公告\n地区：杭州 临平区\n采购人：杭州市临平区交通运输局（杭州市临平区交通运输行政执法队）\n预算：26,844,179 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=JJsQlmjR6VzGECjke%2FRwuA%3D%3D\n\n"
+    }
+  ],
   "previous": {
     "records": [
       {
@@ -4997,43 +5007,43 @@
     ]
   },
   "lastCheck": {
-    "at": "2026-11-29T07:40:39.547Z",
+    "at": "2026-11-29T16:33:59.170Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1786
+        "scanned": 1601
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1873
+        "scanned": 1729
       },
       {
         "source": "zj",
         "code": "110-511933",
         "complete": true,
-        "scanned": 666
+        "scanned": 617
       },
       {
         "source": "zj",
         "code": "110-912804",
         "complete": true,
-        "scanned": 544
+        "scanned": 502
       },
       {
         "source": "zj",
         "code": "110-631167",
         "complete": true,
-        "scanned": 360
+        "scanned": 331
       },
       {
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2606
+        "scanned": 2343
       },
       {
         "source": "nb",
