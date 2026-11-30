@@ -2833,6 +2833,21 @@
     },
     "zj:JJsQlmjR6VzGECjke/RwuA==": {
       "fingerprint": "3219a679eb042a314c5678320c2f2e53e05909dca05f8138ad511922e26fe4cb"
+    },
+    "zj:tqYqLs0sRrkAY5/wJssohQ==": {
+      "fingerprint": "0cb77e5dd52c6e6f13a7daad798574d8323ff73bfcf240e5fa6b5a5efd1cf923"
+    },
+    "zj:ZaTUw9mDrW7FVmQ6RJMYFg==": {
+      "fingerprint": "08eac6024d99d0aeee0b17d4bc930d328de5148615e122791ff29fb0ac0dd8c5"
+    },
+    "zj:PgZBmIgTI7AQUMYrJRLkzg==": {
+      "fingerprint": "9d29f5194245562bc0adcdb68ae8a44c7706fb5c85f69fe2bbbad8428c850011"
+    },
+    "zj:LqhK+4j6Vj+7enj/F7D/bA==": {
+      "fingerprint": "9e171633766dcf5ab8d0f8d7ee5a777be22475da9415c0f1e55d6ef354f06cd4"
+    },
+    "zj:lYoPTwtol7O3jvIELAVZKg==": {
+      "fingerprint": "8df4e0e843e6ecd201ed57945e9ad468b1904ab6cc7c8e3aed32afb6080b03b8"
     }
   },
   "reminders": {
@@ -2847,11 +2862,33 @@
     "health:nb:2026-11-15": true,
     "health:zj:2026-11-16": true,
     "nb:nb:60214976-9488-4919-ad14-afeed071e32b:deadline:1795154400000": true,
-    "health:nb:2026-11-26": true
+    "health:nb:2026-11-26": true,
+    "nb:nb:c37aeaab-7c0e-4db0-a6da-353de7ec8d75:deadline:1796261400000": true
   },
-  "outbox": [],
+  "outbox": [
+    {
+      "id": "96e825ae76b1dff67baf1d228409a7b9c87f55772649c9d4bf30137bebc7e70f",
+      "status": "pending",
+      "summary": "浙采雷达项目更新",
+      "content": "浙采雷达 · 2026/11/30 12:19:40\n新发现公告：关于邱隘镇镇区河道生态养护项目的公开招标公告[宁波市倬正项目管理咨询有限公司]\n类别：河道养护\n公告阶段：招标公告\n地区：宁波 浙江省宁波市鄞州区\n采购人：宁波市鄞州区邱隘镇人民政府\n预算：886,721 元\n正文提取截止时间：2026/12/21 09:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=tqYqLs0sRrkAY5%2FwJssohQ%3D%3D\n\n新发现公告：关于2026-2028年度瓯海区梧田、潘桥、新桥景山、泽雅镇环卫一体化项目中标(成交)结果公告[浙江巨合建设项目管理有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：温州 浙江省温州市瓯海区\n采购人：温州市瓯海区综合行政执法局\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=ZaTUw9mDrW7FVmQ6RJMYFg%3D%3D\n\n新发现公告：关于潮鸣街道2027年街巷保洁服务项目更正公告[欧邦工程管理集团有限公司]\n类别：环卫保洁\n公告阶段：更正公告\n地区：杭州 浙江省杭州市拱墅区\n采购人：杭州市拱墅区人民政府潮鸣街道办事处\n预算：4,187,197.2 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=PgZBmIgTI7AQUMYrJRLkzg%3D%3D\n\n新发现公告：台州市黄岩区人民政府高桥街道办事处2026年11月至12月政府采购意向\n类别：环卫保洁、河道养护\n公告阶段：采购意向\n地区：台州 黄岩区\n采购人：台州市黄岩区人民政府高桥街道办事处\n预算：3,700,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=LqhK%2B4j6Vj%2B7enj%2FF7D%2FbA%3D%3D\n\n新发现公告：关于梨洲街道生活垃圾收集清运及明伟园区、姚江干流垃圾收集与道路绿化养护保洁服务项目中标(成交)结果公告[余姚市姚诚工程管理有限公司]\n类别：环卫保洁、绿化养护\n公告阶段：采购结果\n地区：宁波 浙江省宁波市余姚市\n采购人：余姚市人民政府梨洲街道办事处\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=lYoPTwtol7O3jvIELAVZKg%3D%3D\n\n3天内截止提醒：宁波市福明片区老旧小区综合改造工程—小区与城市主干网衔接的道路工程等项目CCTV检测招标公告\n类别：管网检测修复\n公告阶段：采购公告\n地区：宁波 区域未细分\n采购人：宁波市城市基础设施建设发展中心\n预算：未明确\n正文提取截止时间：2026/12/3 09:30:00（以最新官方公告为准）\n来源：宁波阳光采购服务平台\nhttps://ygcg.nbcqjy.org/detail?bulletinId=c37aeaab-7c0e-4db0-a6da-353de7ec8d75\n\n"
+    }
+  ],
   "previous": {
     "records": [
+      {
+        "id": "tqYqLs0sRrkAY5/wJssohQ==",
+        "source": "zj",
+        "title": "关于邱隘镇镇区河道生态养护项目的公开招标公告[宁波市倬正项目管理咨询有限公司]",
+        "project": "邱隘镇镇区河道生态养护项目",
+        "type": "招标公告",
+        "tags": [
+          "河道养护"
+        ],
+        "published": 1796008679000,
+        "deadline": 1797814800000,
+        "projectCode": "NBZZ-ZB(2026)-065",
+        "categoryCode": "110-684034"
+      },
       {
         "id": "LDaIp680YXyrA5f8tFKL2A==",
         "source": "zj",
@@ -4828,21 +4865,6 @@
         "categoryCode": "110-684034"
       },
       {
-        "id": "FzmN+1uVARptwirU8Ckd8g==",
-        "source": "zj",
-        "title": "关于招标 2026年北海街道新桥江及支流、龙横江等41条河道河面保洁、河岸垃圾清运项目的公开招标公告[浙江益诚工程咨询有限公司]",
-        "project": "招标 2026年北海街道新桥江及支流、龙横江等41条河道河面保洁、河岸垃圾清运项目",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁",
-          "河道养护"
-        ],
-        "published": 1794299708000,
-        "deadline": 1796002200000,
-        "projectCode": "330602266570010000031-BHYC-261110",
-        "categoryCode": "110-684034"
-      },
-      {
         "id": "RKyFITiki/8k/hG+pj7lFQ==",
         "source": "zj",
         "title": "关于小营街道北片6个社区（老浙大、大学路、葵巷、小营巷、马市街、紫金社区）街巷保洁服务项目的公开招标公告[浙江浙坤工程管理有限公司]",
@@ -4928,20 +4950,6 @@
         "categoryCode": "110-684034"
       },
       {
-        "id": "febJ2JEfIK5J/rDpSaCVew==",
-        "source": "zj",
-        "title": "关于2027-2029年杭州市主城区路灯照明设施养护项目的公开招标公告[杭州天恒投资建设管理有限公司]",
-        "project": "2027-2029年杭州市主城区路灯照明设施养护项目",
-        "type": "招标公告",
-        "tags": [
-          "市政养护"
-        ],
-        "published": 1794211868000,
-        "deadline": 1796002200000,
-        "projectCode": "330100264080210000036",
-        "categoryCode": "110-684034"
-      },
-      {
         "id": "TeKdB/z/c+EvsvHgAG6olg==",
         "source": "zj",
         "title": "近岸海域海水水质自动监测数据质量评价服务项目公开招标公告",
@@ -4982,61 +4990,47 @@
         "deadline": 1796086800000,
         "projectCode": "330900265032090000031-TLZB-2026-452",
         "categoryCode": "110-684034"
-      },
-      {
-        "id": "zGNvSSyAWphJ/bIrrQP9nw==",
-        "source": "zj",
-        "title": "关于2026年-2028年盈丰街道建成区道路路灯及景观灯养护项目的公开招标公告[浙江华夏工程管理有限公司]",
-        "project": "2026年-2028年盈丰街道建成区道路路灯及景观灯养护项目",
-        "type": "招标公告",
-        "tags": [
-          "市政养护"
-        ],
-        "published": 1793948456000,
-        "deadline": 1796002200000,
-        "projectCode": "330109269260010000042-YF-2026-JDGK-ZCY24",
-        "categoryCode": "110-684034"
       }
     ]
   },
   "lastCheck": {
-    "at": "2026-11-29T22:57:01.889Z",
+    "at": "2026-11-30T04:19:40.291Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1601
+        "scanned": 1652
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1729
+        "scanned": 1765
       },
       {
         "source": "zj",
         "code": "110-511933",
         "complete": true,
-        "scanned": 617
+        "scanned": 628
       },
       {
         "source": "zj",
         "code": "110-912804",
         "complete": true,
-        "scanned": 502
+        "scanned": 510
       },
       {
         "source": "zj",
         "code": "110-631167",
         "complete": true,
-        "scanned": 331
+        "scanned": 342
       },
       {
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2343
+        "scanned": 2418
       },
       {
         "source": "nb",
