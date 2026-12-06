@@ -5808,43 +5808,43 @@
     ]
   },
   "lastCheck": {
-    "at": "2026-12-06T10:59:52.352Z",
+    "at": "2026-12-06T19:23:23.140Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1657
+        "scanned": 1477
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1944
+        "scanned": 1800
       },
       {
         "source": "zj",
         "code": "110-511933",
         "complete": true,
-        "scanned": 682
+        "scanned": 622
       },
       {
         "source": "zj",
         "code": "110-912804",
         "complete": true,
-        "scanned": 554
+        "scanned": 496
       },
       {
         "source": "zj",
         "code": "110-631167",
         "complete": true,
-        "scanned": 361
+        "scanned": 322
       },
       {
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2612
+        "scanned": 2367
       },
       {
         "source": "nb",
