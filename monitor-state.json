@@ -3538,9 +3538,10 @@
   "outbox": [
     {
       "id": "86a010eda07eb095870c27367cdc0e8329a982cb17c4d723e7e2497cc9f9a570",
-      "status": "dispatching",
+      "status": "accepted",
       "summary": "浙采雷达项目更新",
-      "content": "浙采雷达 · 2026/12/9 06:29:07\n新发现公告：关于2026-2027柯城区公路视频监控维护服务项目的更正公告[浙江中际工程项目管理有限公司]\n类别：市政养护\n公告阶段：更正公告\n地区：衢州 柯城区\n采购人：衢州市柯城区公路管理中心\n预算：399,664 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=wZd8y1r3b9OnrL8zh3J1BQ%3D%3D\n\n"
+      "content": "浙采雷达 · 2026/12/9 06:29:07\n新发现公告：关于2026-2027柯城区公路视频监控维护服务项目的更正公告[浙江中际工程项目管理有限公司]\n类别：市政养护\n公告阶段：更正公告\n地区：衢州 柯城区\n采购人：衢州市柯城区公路管理中心\n预算：399,664 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=wZd8y1r3b9OnrL8zh3J1BQ%3D%3D\n\n",
+      "acceptedAt": "2026-12-08T22:29:11.739Z"
     }
   ],
   "previous": {
