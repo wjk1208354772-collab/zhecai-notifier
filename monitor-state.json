@@ -3700,6 +3700,51 @@
     },
     "nb:nb:5cd0fd85-0aae-4f9a-a6b8-c03c41e25516": {
       "fingerprint": "91ef753f1508629f7eeb1c8faba1a5e8aad92d902437fc1f0a8359a97ba9b910"
+    },
+    "zj:ZUrEZOKA6yXIMunBU66FAA==": {
+      "fingerprint": "3928f886445d2d9abc02800b9a4a51b1718d64888d781465e609a828f88c84b6"
+    },
+    "zj:9cpN4iPUUIpa8Er0jbfqMQ==": {
+      "fingerprint": "89116275f51c70ffd805b9cfe259e0952e7e5dafe38a6d49a38360c4391683bd"
+    },
+    "zj:ct2TKVyquXi28pGAVsJ6+A==": {
+      "fingerprint": "f532796da4af8a6805e2c0f17a06d0a1ebe237ee4e4412e5b6e29fbb2d91ab9f"
+    },
+    "zj:kXu2/BgeICaw0AZ13GuIQA==": {
+      "fingerprint": "9adada26c7554fbccd96a45c642ed9e1c6cf5f61edbb4d2cc0942a7d83aece24"
+    },
+    "zj:Q+4gfn8gBNqUPrdFXnmQ6Q==": {
+      "fingerprint": "9718f53dced61a5f9560ccb4627a314cb8628d41be9b3e02a97a8f9219cdf568"
+    },
+    "zj:sxN1L9JFgsoobgRuRbuGWw==": {
+      "fingerprint": "020b11ab8e986edecf49fcc28802938f39050516b309b367dea52276046041af"
+    },
+    "zj:BerrSB+M7xkzjMAEpmff2g==": {
+      "fingerprint": "6f67a4c6f908a3549263d9b12759434e9608c27e927e7eea5564acfd3f0d4dee"
+    },
+    "zj:fr3JO9Rnp/GFlZGA8K+yJQ==": {
+      "fingerprint": "df2739c7da88035c9d715b30318d6e17c12eb148e4fff2f92ba81f7a510d5af1"
+    },
+    "zj:JYxRG5fCQ0CzJph7m3xVvA==": {
+      "fingerprint": "20efa1738b1a0eaed17d20b455269c2c183bca8f1607fbac54fa76f5b95bd0af"
+    },
+    "zj:pTMSkn68pGEmAll9U1dN2w==": {
+      "fingerprint": "764d64fd072f6663a75df70da348b61e147afd9866d5d422ff48e76a267a698a"
+    },
+    "zj:S3kyATxDcRFTsX33hQkN5Q==": {
+      "fingerprint": "914303c8901524926c05d8785d583ed96e230b2256785590554a3c7aad3e8474"
+    },
+    "zj:Xg1m6rhETa5CHoxEbbkF4g==": {
+      "fingerprint": "1380284419b81119ec21260bca66a578f240a153a12e0e1f810b79cc7d190bb1"
+    },
+    "zj:+IkPQttqPlytSPdlSLR0HQ==": {
+      "fingerprint": "4b1766664d4adbade4582ecf526f7797c4bbbd8d893f1b5672a5bc539c039c2a"
+    },
+    "zj:6fAeItM2hYDuypGgfF8BeQ==": {
+      "fingerprint": "a0243c14725df02eed07b63ba9000a3b59710c043bb0beec7e98e3d58406c024"
+    },
+    "zj:bNXoJPuNdcREZwpheq2gxg==": {
+      "fingerprint": "0f7629b778caf12f27b4f875f8cb9cf683f492a9a33a4b6f20c69a58a5a84ae4"
     }
   },
   "reminders": {
@@ -3716,19 +3761,61 @@
     "nb:nb:60214976-9488-4919-ad14-afeed071e32b:deadline:1795154400000": true,
     "health:nb:2026-11-26": true,
     "nb:nb:c37aeaab-7c0e-4db0-a6da-353de7ec8d75:deadline:1796261400000": true,
-    "nb:nb:5c0774ad-ca50-46e1-987e-bc1bdc99da76:deadline:1796347800000": true
+    "nb:nb:5c0774ad-ca50-46e1-987e-bc1bdc99da76:deadline:1796347800000": true,
+    "nb:nb:dd9d89b7-8966-4078-bd39-e1fb738b844c:deadline:1797211800000": true
   },
   "outbox": [
     {
-      "id": "42472dea8f0ab123ab537a706ebd1cb74b2928a7cc8f64a25182061a6ad70e4c",
-      "status": "accepted",
+      "id": "cf6f26c10cc56182f3168fcb10e23aa8042b116400710cbc2a034551167a918d",
+      "status": "pending",
       "summary": "浙采雷达项目更新",
-      "content": "浙采雷达 · 2026/12/10 18:54:21\n新发现公告：关于海曙区环境卫生服务中心环城西路以东部分片区道路保洁市场化服务项目中标(成交)结果公告[宁波中基国际招标有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：宁波 浙江省宁波市海曙区\n采购人：宁波市海曙区环境卫生服务中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=wpaURTD8eNDOOMlnq%2B5bzw%3D%3D\n\n新发现公告：关于2027年瑞安市老城区、安阳新区市政道路维修服务的公开招标公告[浙江瑞扬工程咨询招标代理股份有限公司]\n类别：市政养护\n公告阶段：招标公告\n地区：温州 瑞安市\n采购人：瑞安市市政工程管理中心\n预算：8,650,000 元\n正文提取截止时间：2026/12/31 09:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=fAwWhdXD7%2Fej3K%2FtV4Pyhw%3D%3D\n\n新发现公告：关于2027年-2028年临平城区桥梁、涵洞、隧道等设施养护项目的公开招标公告[杭州华瑞新洲工程造价咨询有限公司]\n类别：市政养护\n公告阶段：招标公告\n地区：杭州 临平区\n采购人：杭州市临平区综合行政执法局\n预算：24,465,800 元\n正文提取截止时间：2026/12/31 10:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=b2b35uzD66epH074dp3Zgg%3D%3D\n\n新发现公告：关于2027-2028年度东案乡垃圾中转清运政府采购服务项目的竞争性磋商公告[浙江联腾工程咨询有限公司]\n类别：环卫保洁\n公告阶段：非招标公告\n地区：衢州 常山县\n采购人：常山县东案乡人民政府\n预算：750,000 元\n正文提取截止时间：2026/12/22 09:30:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=EAmKy5y6aTm5GXOcDP07uQ%3D%3D\n\n新发现公告：关于2027-2029年度宁波市海曙区天一阁·月湖景区公厕管理服务项目的更正公告[宁波名诚招标代理有限公司]\n类别：环卫保洁\n公告阶段：更正公告\n地区：宁波 浙江省宁波市海曙区\n采购人：宁波市海曙区月湖景区管理所\n预算：1,050,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=c8dWMoZYaimLIm4fhWET0g%3D%3D\n\n新发现公告：关于苍南县金乡镇2026年度河道保洁服务采购项目（重）的竞争性磋商公告[浙江中审工程咨询有限公司]\n类别：河道养护\n公告阶段：非招标公告\n地区：温州 苍南县\n采购人：苍南县金乡镇人民政府\n预算：689,400 元\n正文提取截止时间：2026/12/21 09:30:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=PqPSUnFE1jpn1jpWFkQ57Q%3D%3D\n\n新发现公告：关于2027年新城道路护栏维修养护项目中标(成交)结果公告[浙江天隆工程管理有限公司]\n类别：市政养护\n公告阶段：采购结果\n地区：舟山 舟山市\n采购人：舟山市新城公用事业管理中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=BX5LE6XL3oY17Myho61Ozg%3D%3D\n\n新发现公告：关于淳安县姜家镇郁川溪、横源、玉泉溪河道清淤工程中标(成交)结果公告[浙江之信工程项目管理有限公司]\n类别：河道养护\n公告阶段：采购结果\n地区：杭州 浙江省杭州市淳安县\n采购人：淳安县姜家镇人民政府\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=Z9sAhTXKBrh54fAPA4do9A%3D%3D\n\n新发现公告：杭州市农业技术推广中心（杭州市植保植检中心）2027年1月至6月渔业水域环境监测政府采购意向\n类别：水质监测\n公告阶段：采购意向\n地区：杭州 杭州市\n采购人：杭州市农业技术推广中心（杭州市植保植检中心）\n预算：110,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=k%2BEOLRwNAJBViLE85%2BhMgg%3D%3D\n\n新发现公告：关于奉化区西坞街道市政地下排水管网及污水泵站运营维护服务项目的竞争性磋商公告[宁波阳晟项目管理咨询有限公司]\n类别：市政养护、排水管网养护、泵站养护\n公告阶段：非招标公告\n地区：宁波 浙江省宁波市奉化区\n采购人：宁波市奉化区人民政府西坞街道办事处\n预算：938,317 元\n正文提取截止时间：2026/12/29 14:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=tgkVeJ3vphbSmJHfccAORw%3D%3D\n\n新发现公告：2026年大碶街道乡村公路（璎珞-西山）养护维修工程更正公告\n类别：市政养护\n公告阶段：更正公告\n地区：宁波 北仑区\n采购人：宁波市北仑区人民政府大碶街道办事处\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=bd3q8d74q%2BpaF0cnnZQDww%3D%3D\n\n新发现公告：关于2027年度柯桥区夏履镇集镇环境卫生保洁、垃圾中转站管理及垃圾清运项目废标公告[浙江益诚工程咨询有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：绍兴 浙江省绍兴市柯桥区\n采购人：柯桥区夏履镇人民政府\n预算：2,327,718 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=PELVPHQ6fHT31ytcrtPDJg%3D%3D\n\n新发现公告：浙江松阳经济开发区管理委员会2026年12月政府采购意向\n类别：市政养护\n公告阶段：采购意向\n地区：丽水 松阳县\n采购人：浙江松阳经济开发区管理委员会\n预算：410,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=7OBkRpFuwsXv4t%2BTdiL4VQ%3D%3D\n\n新发现公告：关于萧山区城厢幼儿园2027年校园安保及绿化养护服务政府采购项目中标(成交)结果公告\n类别：绿化养护\n公告阶段：采购结果\n地区：杭州 浙江省杭州市萧山区\n采购人：萧山区城厢幼儿园\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=49juKHa20302md%2FPXX%2BWTw%3D%3D\n\n新发现公告：关于2027年度瓶窑镇环卫保洁、生活垃圾清运等项目（标项五）中标(成交)结果公告[德威工程管理咨询有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：杭州 浙江省杭州市余杭区\n采购人：杭州市余杭区瓶窑镇人民政府\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=IZ0RFZQ3dyYoJjgssjSg4w%3D%3D\n\n新发现公告：关于永康市西城街道原城西新区19个行政村农村生活垃圾清运服务和(夏作自然村、东家园自然村、龙湖西苑小区清扫清运)项目中标(成交)结果公告[浙江致远工程管理有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：金华 浙江省金华市永康市\n采购人：永康市人民政府西城街道办事处\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=QsjzmGgy4xvFkssWPIP2nw%3D%3D\n\n新发现公告：浙江工商大学下沙校区生活垃圾清运2026年12月政府采购意向\n类别：环卫保洁\n公告阶段：采购意向\n地区：省本级/其他 浙江\n采购人：浙江工商大学\n预算：2,300,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=3qzqiEoQswIqYe8Ukla%2F2w%3D%3D\n\n新发现公告：临安区人民政府青山湖街道办事处2026年12月政府采购意向\n类别：环卫保洁\n公告阶段：采购意向\n地区：杭州 临安区\n采购人：临安区人民政府青山湖街道办事处\n预算：2,200,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=E0j9HbjNiUn7JPy7%2FxCdhQ%3D%3D\n\n新发现公告：关于2027年度瓶窑镇环卫保洁、生活垃圾清运等项目（标项六）中标(成交)结果公告[浙江宏顺建设管理有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：杭州 浙江省杭州市余杭区\n采购人：杭州市余杭区瓶窑镇人民政府\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=U2qOXzI4a3bbaF%2FDocWA9A%3D%3D\n\n新发现公告：关于绍兴市柯桥区杨汛桥街道定时定点小区、商业街垃圾清运服务采购项目中标(成交)结果公告[浙江景成工程管理有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：绍兴 浙江省绍兴市柯桥区\n采购人：绍兴市柯桥区杨汛桥街道办事处\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=1swW3%2BO3ymjDZup1LCF8wA%3D%3D\n\n新发现公告：关于嘉兴市南湖区2027年度老旧小区化粪池清理服务项目中标(成交)结果公告[浙江中明工程咨询有限公司]\n类别：排水管网养护\n公告阶段：采购结果\n地区：嘉兴 浙江省嘉兴市南湖区\n采购人：嘉兴市南湖区住房和城乡建设局\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=BRY6k5TNpwJwvsbWR3NlOQ%3D%3D\n\n新发现公告：永嘉县综合行政执法局2026年12月政府采购意向\n类别：排水管网养护、农村生活污水运维\n公告阶段：采购意向\n地区：温州 永嘉县\n采购人：永嘉县综合行政执法局\n预算：44,730,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=xMxB%2FlEznYAtxnWW96tC6Q%3D%3D\n\n新发现公告：关于开化县“四好农村路”2026年农村公路养护工程（乡、村道）（杨林镇）中标(成交)结果公告[浙江天册工程管理有限公司]\n类别：市政养护\n公告阶段：采购结果\n地区：衢州 浙江省衢州市开化县\n采购人：开化县杨林镇人民政府\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=zuVWKRNM8NL%2Bbrb2B6YQPA%3D%3D\n\n新发现公告：关于杭垓镇集镇2027年度物业服务采购项目（集镇保洁、垃圾清运）的更正公告\n类别：环卫保洁\n公告阶段：更正公告\n地区：湖州 安吉县\n采购人：安吉县杭垓镇人民政府\n预算：2,300,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=CeBnDCqq1gC%2FsoHiauKW8A%3D%3D\n\n新发现公告：关于2027年昌化镇集镇综合保洁项目的公开招标公告[浙江明业项目管理有限公司]\n类别：环卫保洁\n公告阶段：招标公告\n地区：杭州 临安区\n采购人：临安区昌化镇人民政府\n预算：4,000,000 元\n正文提取截止时间：2026/12/30 14:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=bN6F7bfkXv%2BpUt5jzo7SAg%3D%3D\n\n新发现公告：嘉善高级中学2026年12月政府采购意向\n类别：绿化养护\n公告阶段：采购意向\n地区：嘉兴 嘉善县\n采购人：嘉善高级中学\n预算：240,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=laNXRSnWA0zPmGoCFNIbrw%3D%3D\n\n新发现公告：2027年-2029年公路日常养护工程（含绿化）采购公告\n类别：市政养护、绿化养护\n公告阶段：采购公告\n地区：宁波 区域未细分\n采购人：宁波大通开发有限公司\n预算：未明确\n正文提取截止时间：2026/12/25 09:30:00（以最新官方公告为准）\n来源：宁波阳光采购服务平台\nhttps://ygcg.nbcqjy.org/detail?bulletinId=5cd0fd85-0aae-4f9a-a6b8-c03c41e25516\n\n",
-      "acceptedAt": "2026-12-10T10:54:26.215Z"
+      "content": "浙采雷达 · 2026/12/11 12:30:44\n新发现公告：关于2027年-2028年临平区核心区块道路绿化养护二标段的公开招标公告[杭州驰超建设项目管理有限公司]\n类别：绿化养护\n公告阶段：招标公告\n地区：杭州 临平区\n采购人：杭州市临平区综合行政执法局\n预算：11,961,600 元\n正文提取截止时间：2027/1/12 10:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=ZUrEZOKA6yXIMunBU66FAA%3D%3D\n\n新发现公告：关于诸暨市暨阳街道2027年度张庄工业园区垃圾清运服务采购的更正公告[世创工程咨询（诸暨）有限公司]\n类别：环卫保洁\n公告阶段：更正公告\n地区：绍兴 诸暨市\n采购人：诸暨市人民政府暨阳街道办事处\n预算：1,500,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=9cpN4iPUUIpa8Er0jbfqMQ%3D%3D\n\n新发现公告：关于余姚市园林风景管理中心2027年兰江广场绿雕加固暨养护项目（重发）中标(成交)结果公告[浙江康正工程管理有限公司]\n类别：绿化养护\n公告阶段：采购结果\n地区：宁波 浙江省宁波市余姚市\n采购人：余姚市园林风景管理中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=ct2TKVyquXi28pGAVsJ6%2BA%3D%3D\n\n新发现公告：关于浙江省中医院钱塘院区2027年度生活垃圾清运处置服务废标公告[浙江省国际技术设备招标有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：省本级/其他 浙江\n采购人：浙江省中医院\n预算：460,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=kXu2%2FBgeICaw0AZ13GuIQA%3D%3D\n\n新发现公告：杭州市滨江区综合行政执法局2027年2月政府采购意向\n类别：管网检测修复\n公告阶段：采购意向\n地区：杭州 滨江区\n采购人：杭州市滨江区综合行政执法局\n预算：20,000,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=Q%2B4gfn8gBNqUPrdFXnmQ6Q%3D%3D\n\n新发现公告：关于2027年笕桥街道辖区71座公厕保洁服务项目标项一中标(成交)结果公告[浙江华耀建设咨询有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：杭州 浙江省杭州市上城区\n采购人：杭州市上城区笕桥街道社区治理服务中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=sxN1L9JFgsoobgRuRbuGWw%3D%3D\n\n新发现公告：关于2027年笕桥街道辖区71座公厕保洁服务项目标项四中标(成交)结果公告[浙江和源项目管理有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：杭州 浙江省杭州市上城区\n采购人：杭州市上城区笕桥街道社区治理服务中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=BerrSB%2BM7xkzjMAEpmff2g%3D%3D\n\n新发现公告：关于2027年笕桥街道辖区71座公厕保洁服务项目标项三中标(成交)结果公告[杭州广厦建筑咨询有限公司]\n类别：环卫保洁\n公告阶段：采购结果\n地区：杭州 浙江省杭州市上城区\n采购人：杭州市上城区笕桥街道社区治理服务中心\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=fr3JO9Rnp%2FGFlZGA8K%2ByJQ%3D%3D\n\n新发现公告：关于新昌县澄潭街道（梅渚片）生活垃圾收集、清运、处理采购项目废标公告[新昌县晨升工程项目管理有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：绍兴 浙江省绍兴市新昌县\n采购人：新昌县澄潭街道办事处\n预算：900,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=JYxRG5fCQ0CzJph7m3xVvA%3D%3D\n\n新发现公告：关于所前镇工业园区保洁及绿化养护项目的公开招标公告[浙江富力诚欣工程顾问有限公司]\n类别：绿化养护\n公告阶段：招标公告\n地区：杭州 萧山区\n采购人：杭州市萧山区所前镇人民政府\n预算：1,920,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=pTMSkn68pGEmAll9U1dN2w%3D%3D\n\n新发现公告：宁波市北仑区春晓街道办事处2026年12月政府采购意向\n类别：市政养护\n公告阶段：采购意向\n地区：宁波 北仑区\n采购人：宁波市北仑区春晓街道办事处\n预算：374,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=S3kyATxDcRFTsX33hQkN5Q%3D%3D\n\n新发现公告：关于浙江省第五监狱部分道路维修工程中标(成交)结果公告[浙江九天工程咨询有限公司]\n类别：市政养护\n公告阶段：采购结果\n地区：省本级/其他 浙江\n采购人：浙江省第五监狱\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=Xg1m6rhETa5CHoxEbbkF4g%3D%3D\n\n新发现公告：关于瓶窑镇路灯及景观灯养护服务采购项目的公开招标公告[文华工程咨询股份有限公司]\n类别：市政养护\n公告阶段：招标公告\n地区：杭州 余杭区\n采购人：杭州市余杭区瓶窑镇人民政府\n预算：950,000 元\n正文提取截止时间：2026/12/31 10:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=%2BIkPQttqPlytSPdlSLR0HQ%3D%3D\n\n新发现公告：关于2026年柯桥区河道水环境及总氮排查溯源检测项目的公开招标公告[浙江天源工程管理咨询有限公司]\n类别：水质监测\n公告阶段：招标公告\n地区：绍兴 柯桥区\n采购人：绍兴市生态环境局柯桥分局\n预算：1,060,000 元\n正文提取截止时间：2026/12/31 09:00:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=6fAeItM2hYDuypGgfF8BeQ%3D%3D\n\n新发现公告：关于2027年路桥区雨水管网养护项目中标(成交)结果公告[建经投资咨询有限公司]\n类别：排水管网养护\n公告阶段：采购结果\n地区：台州 浙江省台州市路桥区\n采购人：台州市路桥区综合行政执法局\n预算：未明确\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=bNXoJPuNdcREZwpheq2gxg%3D%3D\n\n3天内截止提醒：公元世家、东方瑞市、春江花城绿化养护服务采购公告\n类别：绿化养护\n公告阶段：采购公告\n地区：宁波 区域未细分\n采购人：宁波天宁物业有限公司\n预算：未明确\n正文提取截止时间：2026/12/14 09:30:00（以最新官方公告为准）\n来源：宁波阳光采购服务平台\nhttps://ygcg.nbcqjy.org/detail?bulletinId=dd9d89b7-8966-4078-bd39-e1fb738b844c\n\n"
     }
   ],
   "previous": {
     "records": [
+      {
+        "id": "ZUrEZOKA6yXIMunBU66FAA==",
+        "source": "zj",
+        "title": "关于2027年-2028年临平区核心区块道路绿化养护二标段的公开招标公告[杭州驰超建设项目管理有限公司]",
+        "project": "2027年-2028年临平区核心区块道路绿化养护二标段",
+        "type": "招标公告",
+        "tags": [
+          "绿化养护"
+        ],
+        "published": 1796961882000,
+        "deadline": 1799719200000,
+        "projectCode": "330113260600010000060-012",
+        "categoryCode": "110-684034"
+      },
+      {
+        "id": "+IkPQttqPlytSPdlSLR0HQ==",
+        "source": "zj",
+        "title": "关于瓶窑镇路灯及景观灯养护服务采购项目的公开招标公告[文华工程咨询股份有限公司]",
+        "project": "瓶窑镇路灯及景观灯养护服务采购项目",
+        "type": "招标公告",
+        "tags": [
+          "市政养护"
+        ],
+        "published": 1796951213000,
+        "deadline": 1798682400000,
+        "projectCode": "330110265190120000112-ZJWH-2026-019",
+        "categoryCode": "110-684034"
+      },
+      {
+        "id": "6fAeItM2hYDuypGgfF8BeQ==",
+        "source": "zj",
+        "title": "关于2026年柯桥区河道水环境及总氮排查溯源检测项目的公开招标公告[浙江天源工程管理咨询有限公司]",
+        "project": "2026年柯桥区河道水环境及总氮排查溯源检测项目",
+        "type": "招标公告",
+        "tags": [
+          "水质监测"
+        ],
+        "published": 1796950707000,
+        "deadline": 1798678800000,
+        "projectCode": "330603263270010000052-绍柯采〔2026〕4827号",
+        "categoryCode": "110-684034"
+      },
       {
         "id": "fAwWhdXD7/ej3K/tV4Pyhw==",
         "source": "zj",
@@ -5715,62 +5802,6 @@
         "categoryCode": "110-684034"
       },
       {
-        "id": "Jp8xTp5SVlxMl596BFlZnw==",
-        "source": "zj",
-        "title": "关于大唐街道集镇区域2027年北片（大唐片区）保洁服务采购项目的公开招标公告[诸暨市乐乐工程咨询有限公司]",
-        "project": "大唐街道集镇区域2027年北片（大唐片区）保洁服务采购项目",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1795169257000,
-        "deadline": 1796950800000,
-        "projectCode": "330681263060010000023-诸暨乐乐2026-11-18",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "kFmTBXSdtxcBAd8gwFJKSA==",
-        "source": "zj",
-        "title": "关于浙江省中医院钱塘院区2027年度生活垃圾清运处置服务公开招标公告[浙江省国际技术设备招标有限公司]",
-        "project": "钱塘院区2027年度生活垃圾清运处置服务",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1795168292000,
-        "deadline": 1796952600000,
-        "projectCode": "330000263210280000323-0625-26217J14",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "jCJ8u5JRG7FqmLElYzTZGw==",
-        "source": "zj",
-        "title": "关于新昌县澄潭街道（梅渚片）生活垃圾收集、清运、处理采购项目的公开招标公告[新昌县晨升工程项目管理有限公司]",
-        "project": "新昌县澄潭街道（梅渚片）生活垃圾收集、清运、处理采购项目",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1795167171000,
-        "deadline": 1796950800000,
-        "projectCode": "330624260890010000010-[2026]2026号",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "E/Ux4I/HvlKefJeHNM/x4w==",
-        "source": "zj",
-        "title": "关于2027年-2029年浦江县郑家坞镇镇区环境卫生保洁项目的公开招标公告[科信联合工程咨询有限公司]",
-        "project": "2027年-2029年浦江县郑家坞镇镇区环境卫生保洁项目",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1795165388000,
-        "deadline": 1796952600000,
-        "projectCode": "330726261720010000021-KXGK20262225",
-        "categoryCode": "110-684034"
-      },
-      {
         "id": "qbVqr1PgsN3JNOhC1IDWkA==",
         "source": "zj",
         "title": "关于杭州市生态环境局建德分局2026-2028年建德市农村生活污水处理设施及水环境检测采购项目的公开招标公告[杭州欣兴建设工程招标代理有限公司]",
@@ -5814,34 +5845,6 @@
         "categoryCode": "110-684034"
       },
       {
-        "id": "MVCpD6z6S8RlsSEt8wXk8w==",
-        "source": "zj",
-        "title": "关于2026-2028年公望隧道、东大道隧道设施养护服务项目的公开招标公告[浙江建安工程管理有限公司]",
-        "project": "2026-2028年公望隧道、东大道隧道设施养护服务项目",
-        "type": "招标公告",
-        "tags": [
-          "市政养护"
-        ],
-        "published": 1795160663000,
-        "deadline": 1796954400000,
-        "projectCode": "330111261310010000071",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "qWScmQaYbwz9xqlYosKoAw==",
-        "source": "zj",
-        "title": "关于2027-2028年度校园垃圾清运服务（第二次）公开招标公告[华诚工程咨询集团有限公司]",
-        "project": "2027-2028年度校园垃圾清运服务（第二次）",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1795158930000,
-        "deadline": 1796952600000,
-        "projectCode": "330000263030250000320-HCZX-ZC-[2026]1468（1）",
-        "categoryCode": "110-684034"
-      },
-      {
         "id": "xFx1rzAq1B7kS2rQSkC82g==",
         "source": "zj",
         "title": "关于2027年织里镇农村公路日常养护项目的公开招标公告[浙江建科工程项目管理有限公司]",
@@ -5853,20 +5856,6 @@
         "published": 1795145035000,
         "deadline": 1796967000000,
         "projectCode": "330502262910680000023-JKHZ-2026-063(CG）",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "EYE+tCwBUziANnV5F6kfkQ==",
-        "source": "zj",
-        "title": "关于城市桥梁、地下通道、绿道等设施维护养护项目的公开招标公告[浙江天隆工程管理有限公司]",
-        "project": "城市桥梁、地下通道、绿道等设施维护养护项目",
-        "type": "招标公告",
-        "tags": [
-          "市政养护"
-        ],
-        "published": 1795070581000,
-        "deadline": 1796950800000,
-        "projectCode": "330900265032040000052-TLZB-2026-499",
         "categoryCode": "110-684034"
       },
       {
@@ -5882,75 +5871,47 @@
         "deadline": 1796970600000,
         "projectCode": "330900265032040000054-TLZB-2026-500",
         "categoryCode": "110-684034"
-      },
-      {
-        "id": "ZLuWLqKrCxe00nop7JdNyQ==",
-        "source": "zj",
-        "title": "关于义乌市人民政府福田街道诚信社区等社区两定四分点垃圾清运项目的公开招标公告[浙江至诚工程咨询有限责任公司]",
-        "project": "义乌市人民政府福田街道诚信社区等社区两定四分点垃圾清运项目",
-        "type": "招标公告",
-        "tags": [
-          "环卫保洁"
-        ],
-        "published": 1794983196000,
-        "deadline": 1796959800000,
-        "projectCode": "330782261170010000057-SJZJZC2026465GK",
-        "categoryCode": "110-684034"
-      },
-      {
-        "id": "EvD1g/WAe/+yt5vs5z5vDg==",
-        "source": "zj",
-        "title": "关于义乌市人民政府福田街道河道保洁项目的公开招标公告[浙江至诚工程咨询有限责任公司]",
-        "project": "义乌市人民政府福田街道河道保洁项目",
-        "type": "招标公告",
-        "tags": [
-          "河道养护"
-        ],
-        "published": 1794983177000,
-        "deadline": 1796952600000,
-        "projectCode": "330782261170010000056-SJZJZC2026464GK",
-        "categoryCode": "110-684034"
       }
     ]
   },
   "lastCheck": {
-    "at": "2026-12-10T10:54:21.357Z",
+    "at": "2026-12-11T04:30:44.213Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1553
+        "scanned": 1420
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1868
+        "scanned": 1683
       },
       {
         "source": "zj",
         "code": "110-511933",
         "complete": true,
-        "scanned": 676
+        "scanned": 578
       },
       {
         "source": "zj",
         "code": "110-912804",
         "complete": true,
-        "scanned": 557
+        "scanned": 528
       },
       {
         "source": "zj",
         "code": "110-631167",
         "complete": true,
-        "scanned": 361
+        "scanned": 339
       },
       {
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2619
+        "scanned": 2451
       },
       {
         "source": "nb",
@@ -5968,7 +5929,7 @@
         "source": "nb",
         "code": "22",
         "complete": true,
-        "scanned": 350
+        "scanned": 300
       },
       {
         "source": "nb",
