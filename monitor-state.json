@@ -3930,9 +3930,10 @@
   "outbox": [
     {
       "id": "54adcab8660150bf6ba03c46208561eca1cbb10b1316e6e26904059b95e72495",
-      "status": "dispatching",
+      "status": "accepted",
       "summary": "浙采雷达项目更新",
-      "content": "浙采雷达 · 2026/12/13 11:23:41\n新发现公告：关于2027-2028年度校园垃圾清运服务（第二次）废标公告[华诚工程咨询集团有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：省本级/其他 浙江\n采购人：浙江外国语学院\n预算：820,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=2BJ3pRJK8BqUjnR2YNiiTg%3D%3D\n\n新发现公告：关于洞头区大门镇道路保洁项目（2027年-2028年）的公开招标公告[温州市滨海招标代理有限公司]\n类别：环卫保洁\n公告阶段：招标公告\n地区：温州 洞头区\n采购人：温州市洞头区大门镇人民政府\n预算：2,000,000 元\n正文提取截止时间：2027/1/4 09:30:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=hipKcSQSKNf29Jsi%2BrhfBA%3D%3D\n\n"
+      "content": "浙采雷达 · 2026/12/13 11:23:41\n新发现公告：关于2027-2028年度校园垃圾清运服务（第二次）废标公告[华诚工程咨询集团有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：省本级/其他 浙江\n采购人：浙江外国语学院\n预算：820,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=2BJ3pRJK8BqUjnR2YNiiTg%3D%3D\n\n新发现公告：关于洞头区大门镇道路保洁项目（2027年-2028年）的公开招标公告[温州市滨海招标代理有限公司]\n类别：环卫保洁\n公告阶段：招标公告\n地区：温州 洞头区\n采购人：温州市洞头区大门镇人民政府\n预算：2,000,000 元\n正文提取截止时间：2027/1/4 09:30:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=hipKcSQSKNf29Jsi%2BrhfBA%3D%3D\n\n",
+      "acceptedAt": "2026-12-13T03:23:45.445Z"
     }
   ],
   "previous": {
