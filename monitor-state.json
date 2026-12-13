@@ -3927,15 +3927,7 @@
     "nb:nb:dd9d89b7-8966-4078-bd39-e1fb738b844c:deadline:1797211800000": true,
     "nb:nb:c659be70-2655-4d85-a3ed-3f52c4a45e91:deadline:1797298200000": true
   },
-  "outbox": [
-    {
-      "id": "54adcab8660150bf6ba03c46208561eca1cbb10b1316e6e26904059b95e72495",
-      "status": "accepted",
-      "summary": "浙采雷达项目更新",
-      "content": "浙采雷达 · 2026/12/13 11:23:41\n新发现公告：关于2027-2028年度校园垃圾清运服务（第二次）废标公告[华诚工程咨询集团有限公司]\n类别：环卫保洁\n公告阶段：废标公告\n地区：省本级/其他 浙江\n采购人：浙江外国语学院\n预算：820,000 元\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=2BJ3pRJK8BqUjnR2YNiiTg%3D%3D\n\n新发现公告：关于洞头区大门镇道路保洁项目（2027年-2028年）的公开招标公告[温州市滨海招标代理有限公司]\n类别：环卫保洁\n公告阶段：招标公告\n地区：温州 洞头区\n采购人：温州市洞头区大门镇人民政府\n预算：2,000,000 元\n正文提取截止时间：2027/1/4 09:30:00（以最新官方公告为准）\n来源：浙江政府采购网\nhttps://zfcg.czt.zj.gov.cn/site/detail?parentId=600007&articleId=hipKcSQSKNf29Jsi%2BrhfBA%3D%3D\n\n",
-      "acceptedAt": "2026-12-13T03:23:45.445Z"
-    }
-  ],
+  "outbox": [],
   "previous": {
     "records": [
       {
@@ -6249,43 +6241,43 @@
     ]
   },
   "lastCheck": {
-    "at": "2026-12-13T03:23:41.013Z",
+    "at": "2026-12-13T18:35:57.507Z",
     "coverage": [
       {
         "source": "zj",
         "code": "110-600268",
         "complete": true,
-        "scanned": 1539
+        "scanned": 1386
       },
       {
         "source": "zj",
         "code": "110-684034",
         "complete": true,
-        "scanned": 1813
+        "scanned": 1618
       },
       {
         "source": "zj",
         "code": "110-511933",
         "complete": true,
-        "scanned": 619
+        "scanned": 569
       },
       {
         "source": "zj",
         "code": "110-912804",
         "complete": true,
-        "scanned": 563
+        "scanned": 512
       },
       {
         "source": "zj",
         "code": "110-631167",
         "complete": true,
-        "scanned": 362
+        "scanned": 323
       },
       {
         "source": "zj",
         "code": "110-188043",
         "complete": true,
-        "scanned": 2690
+        "scanned": 2387
       },
       {
         "source": "nb",
